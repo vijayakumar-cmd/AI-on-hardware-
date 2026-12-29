@@ -1,0 +1,5 @@
+Class_ID,Class_Name,Float_Logit,Q8_8_Hex,Q8_8_Decimal_Equivalent
+0,Healthy Leaf,-0.06468445,16'hFFEF,-17
+1,Early Blight,0.14267284,16'h0025,37
+2,Late Blight,-0.013749862,16'hFFFC,-4
+3,Septoria Leaf Spot,-0.09675084,16'hFFE7,-25
